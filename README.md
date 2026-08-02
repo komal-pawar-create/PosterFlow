@@ -1,21 +1,86 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+ # PosterFlow
 
-# Run and deploy your AI Studio app
+PosterFlow is an Android application built with Kotlin and Jetpack Compose that enables users to create professional posters using customizable templates. Users can personalize posters by adding their own photos and text, then download or share the final design directly from the app.
 
-This contains everything you need to run your app locally.
+## Features
 
-View your app in AI Studio: https://ai.studio/apps/048324f4-766e-4c11-8476-c752dc0915fd
+- Modern Material 3 UI
+- Jetpack Compose based interface
+- Multiple poster categories
+  - Birthday
+  - Welcome
+  - Achievement
+  - income
+- Editable poster templates
+- User photo selection
+- Custom text editing
+- Poster preview
+- Download poster to device
+- Share poster with other apps
+- Responsive layouts for different screen sizes
 
-## Run Locally
+## Tech Stack
 
-**Prerequisites:**  [Android Studio](https://developer.android.com/studio)
+- Kotlin
+- Jetpack Compose
+- Material 3
+- Android SDK
+- Git
+- GitHub
 
+## Project Structure
 
-1. Open Android Studio
-2. Select **Open** and choose the directory containing this project
-3. Allow Android Studio to fix any incompatibilities as it imports the project.
-4. Create a file named `.env` in the project directory and set `GEMINI_API_KEY` in that file to your Gemini API key (see `.env.example` for an example)
-5. Remove this line from the app's `build.gradle.kts` file: `signingConfig = signingConfigs.getByName("debugConfig")`
-6. Run the app on an emulator or physical device
+```
+app/
+ ├── ui/
+ │   ├── screens/
+ │   ├── components/
+ │   └── theme/
+ ├── data/
+ ├── utils/
+ ├── models/
+ └── MainActivity.kt
+```
+
+## Screens
+
+- Splash Screen
+- Dashboard
+- Categories
+- Template Selection
+- Poster Editor
+- Preview Screen
+- My Designs
+- Profile
+
+## How It Works
+
+1. Launch the application.
+2. Select a poster category.
+3. Choose a template.
+4. Add your photo.
+5. Edit the required text.
+6. Preview the poster.
+7. Download or share the final poster.
+
+## Learning Outcomes
+
+This project helped me gain practical experience with:
+
+- Android application development
+- Jetpack Compose UI
+- State management
+- Navigation
+- Image handling
+- UI design principles
+- Git version control
+
+## Future Improvements
+
+- AI-assisted poster generation
+- More premium templates
+- Animation support
+
+## Author
+
+Developed by komal pawar
